@@ -1,0 +1,4 @@
+# Default Sponsor button for all @leduc2404 public repositories
+# Supports GitHub Sponsors & lduc.tech (VietQR + Crypto BEP20)
+github: [leduc2404]
+custom: ['https://lduc.tech/sponsor']
